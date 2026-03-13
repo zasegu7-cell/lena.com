@@ -1,1 +1,102 @@
+<!DOCTYPE html>
+<html lang="fr">
 
+<head>
+<meta charset="UTF-8">
+<title>Mon giga site</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family:Arial;
+    background:linear-gradient(120deg,#4facfe,#00f2fe);
+    color:white;
+    text-align:center;
+}
+
+header{
+    padding:40px;
+    font-size:40px;
+    font-weight:bold;
+}
+
+section{
+    padding:40px;
+}
+
+button{
+    padding:15px 30px;
+    font-size:18px;
+    border:none;
+    border-radius:10px;
+    background:white;
+    color:#333;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.1);
+    background:#ffd43b;
+}
+
+#message{
+    margin-top:30px;
+    font-size:25px;
+}
+
+img{
+    width:300px;
+    border-radius:20px;
+    margin-top:20px;
+}
+
+footer{
+    margin-top:60px;
+    padding:20px;
+    background:rgba(0,0,0,0.2);
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+🚀 Mon Super Site
+</header>
+
+<section>
+
+<h2>Bienvenue sur mon premier vrai site</h2>
+
+<p>Clique sur le bouton pour voir quelque chose de cool.</p>
+
+<button onclick="changerMessage()">
+Clique ici
+</button>
+
+<div id="message"></div>
+
+<img src="https://picsum.photos/400">
+
+</section>
+
+<footer>
+Site créé par moi 😎
+</footer>
+
+<script>
+
+function changerMessage(){
+
+document.getElementById("message").innerHTML =
+"🔥 Bravo ! Tu viens d'utiliser un bouton interactif.";
+
+}
+
+</script>
+
+</body>
+</html>
